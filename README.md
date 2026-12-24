@@ -4,6 +4,8 @@
 Amazon · BEN Tech Cloud Connect · HQ2  
 November 2026
 
+**Evidence:** Team-prototype case study and official event resources. The team's source repository is not included.
+
 ## Overview
 
 At Amazon's BEN Tech Cloud Connect event, I collaborated with a small team of three to five participants to prototype a web application using Amazon Quick generative AI.
